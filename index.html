@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Digital Platform for Issue Reporting</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+Digital Platform for Issue Reporting
+</header>
+
+<!-- LOGIN -->
+
+<div id="login" class="page active">
+
+<div class="container">
+
+<h2>Login</h2>
+
+<input id="username" placeholder="Username">
+
+<input id="password" type="password" placeholder="Password">
+
+<select id="role">
+<option>Student</option>
+<option>Admin</option>
+</select>
+
+<button onclick="login()">Login</button>
+
+</div>
+
+</div>
+
+<!-- USER DASHBOARD -->
+
+<div id="dashboard" class="page">
+
+<div class="dashboard">
+
+<h2>User Dashboard</h2>
+
+<button onclick="showPage('complaint')">Submit Complaint</button>
+
+<button onclick="showPage('track');loadUserTable()">Track Complaint</button>
+
+</div>
+
+</div>
+
+<!-- SUBMIT COMPLAINT -->
+
+<div id="complaint" class="page">
+
+<div class="container">
+
+<h2>Submit Complaint</h2>
+
+<select id="category">
+<option>Water</option>
+<option>Internet</option>
+<option>Hostel</option>
+<option>Cleanliness</option>
+<option>Bullying</option>
+<option>Food</option>
+<option>Electricity</option>
+<option>Other</option>
+</select>
+
+<textarea id="desc" placeholder="Describe problem"></textarea>
+
+<input id="image" type="file">
+
+<button onclick="submitComplaint()">Submit</button>
+
+</div>
+
+</div>
+
+<!-- TRACK -->
+
+<div id="track" class="page">
+
+<h2 style="text-align:center">Complaint Status</h2>
+
+<table id="userTable"></table>
+
+</div>
+
+<!-- ADMIN -->
+
+<div id="admin" class="page">
+
+<h2 style="text-align:center">Admin Dashboard</h2>
+
+<table id="adminTable"></table>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+
